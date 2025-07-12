@@ -11,21 +11,11 @@ import java.time.Month;
 import java.util.List;
 
 @SpringBootApplication
-@RestController
 public class FirstSpringApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(FirstSpringApplication.class, args);
 	}
-	@GetMapping
-	public List<Student> hello()
-	{
-		return List.of
-				(
-						new Student(
-								1L,"Ronell","Ronell3281@gmail.com", LocalDate.of(2000, Month.FEBRUARY,5),25
-						)
-				);
-	}
+
 
 }
